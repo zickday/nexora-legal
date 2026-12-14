@@ -24,6 +24,6 @@ By inviting, installing, or using any Discord bot, application, or service provi
 * All Services are provided **"as is"** without warranties of uninterrupted uptime or error-free operation.
 * Nexora Systems is not liable for any data loss, server configuration issues, or damages resulting from the use or unavailability of the Services.
 
-## 6. Changes & Contact
+## 6. Changes & Support
 * We may update these Terms at any time. Continued use of our Services after updates constitutes acceptance of the revised Terms.
-* For questions or support, please contact the developer via Discord (**@zickdayy**).
+* For questions, bug reports, or bot support, please join our official **Nexora Discord Server** (`https://discord.gg/nexoramc`) and open a support ticket *(primarily German-speaking Minecraft & gaming community, English bot support available via ticket)*, or contact the developer via Discord (**@zickdayy**).
