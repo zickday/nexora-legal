@@ -19,7 +19,8 @@ Depending on which Nexora Systems Services and features you use, we only store t
 
 ## 3. Data Retention & Deletion
 * **Self-Service Deletion:** Where supported (such as `/ki_del` for AI chat history), you can delete your stored data directly via bot commands.
-* **Full Data Deletion & Support:** You may request complete deletion of all data associated with your Discord User ID or Server ID at any time by joining our official **Nexora Systems Support Server** (`https://discord.gg`) and opening a support ticket *(primarily German-speaking community, English support available via ticket)*, or by contacting the developer (**@zickdayy**) on Discord.
+* **Full Data Deletion & Support:** You may request complete deletion of all data associated with your Discord User ID or Server ID at any time by joining our official **Nexora Discord Server** (`https://discord.gg/nexoramc`) and opening a support ticket *(primarily German-speaking Minecraft & gaming community, English bot support available via ticket)*, or by contacting the developer (**@zickdayy**) on Discord.
+
 
 ## 4. Security
 * All stored data is kept in access-restricted databases on our hosting infrastructure and is only accessible to authorized Nexora Systems operators.
